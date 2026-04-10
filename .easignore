@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+node_modules/**
+
+# Expo
+.expo/
+.expo/**
+
+# Build outputs
+android/
+android/**
+ios/
+ios/**
+dist/
+dist/**
+build/
+build/**
+
+# Git
+.git/
+.git/**
+
+# Outside folders (parent directory)
+../backend/
+../backend/**
+../frontend/
+../frontend/**
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
